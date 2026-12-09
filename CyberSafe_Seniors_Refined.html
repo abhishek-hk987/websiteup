@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CyberSafe Seniors – A guide to online safety</title>
+<meta name="claude:search" content="CyberSafe Seniors is a multi-page online safety guide for older adults in India: how to spot scams, protect OTPs and PINs, pay safely with UPI, handle WhatsApp messages and calls, and what to do after fraud, with a Spot the Scam exercise and quiz. Calm editorial navy, cream and brass design with text-size and high-contrast controls. Includes English, Hindi and Malayalam interface support, practice activities and quiz. Includes three Spot the Scam messages, an eight-question quiz and a personal, unofficial completion certificate.">
+<meta name="description" content="A calm, practical multilingual online safety guide for older adults in India, with scam practice, a quiz and a personal certificate.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Serif+Devanagari:wght@600&family=Noto+Sans+Malayalam:wght@400;700&family=Noto+Serif+Malayalam:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4ee;--card:#fff;--ink:#14202f;--mut:#4b5667;--line:#ddd5c5;--dk:#0f1c2e;--g:#1f5c52;--gb:#e4efeb;--r:#8e2b2b;--rb:#f7e7e4;--br:#8a6420;--btn:#0f1c2e;--btnt:#fff;--ui:"Atkinson Hyperlegible",Verdana,sans-serif;--disp:Fraunces,Georgia,serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1621;--card:#162130;--ink:#ebe7de;--mut:#a9b3c0;--line:#2b394b;--dk:#08101a;--g:#6fc2b0;--gb:#14312e;--r:#f09a90;--rb:#331b1b;--br:#d9b36a;--btn:#e9dcc0;--btnt:#0f1c2e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1621;--card:#162130;--ink:#ebe7de;--mut:#a9b3c0;--line:#2b394b;--dk:#08101a;--g:#6fc2b0;--gb:#14312e;--r:#f09a90;--rb:#331b1b;--br:#d9b36a;--btn:#e9dcc0;--btnt:#0f1c2e;color-scheme:dark}
+body.hc{--bg:#fff;--card:#fff;--ink:#000;--mut:#000;--line:#000;--dk:#000;--g:#004d40;--gb:#fff;--r:#800000;--rb:#fff;--br:#000;--btn:#000;--btnt:#fff}
+*{box-sizing:border-box}
+html{font-size:20px;scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 var(--ui)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--dk);z-index:30}
+body.hc .card,body.hc .ex,body.hc .hmsg{border:2px solid #000}
+:focus-visible{outline:4px solid var(--br);outline-offset:3px}
+header :focus-visible,footer :focus-visible,.dk :focus-visible,.util :focus-visible{outline-color:#e9c77d}
+a{color:var(--g)}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.4rem}
+.util{background:var(--dk);color:#c9d1dc;font-size:.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.util .wrap{display:flex;gap:.6rem;align-items:center;justify-content:flex-end;padding-top:.3rem;padding-bottom:.3rem}
+.util button{min-height:2.2rem;min-width:2.2rem;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:.25rem;font:700 .8rem var(--ui);cursor:pointer;padding:0 .6rem}
+.util button:hover,.util button[aria-pressed=true]{background:#fff;color:#0f1c2e}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--dk);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.6rem;padding-top:.7rem;padding-bottom:.7rem}
+.brand{font:600 1.35rem var(--disp);color:#fff;text-decoration:none;margin-right:auto;letter-spacing:-.01em}
+.brand em{font-style:normal;color:#e9c77d}
+nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+nav a{color:#dbe2ec;text-decoration:none;padding:.5rem .75rem;font-size:.9rem;font-weight:700;border-bottom:2px solid transparent}
+nav a:hover{color:#fff}nav a[aria-current=page]{color:#fff;border-bottom-color:#e9c77d}
+nav a.cta{background:#e9dcc0;color:#0f1c2e;border-radius:.25rem;margin-left:.4rem;border:0}
+h1,h2,h3{font-family:var(--disp);font-weight:600;line-height:1.1;margin:0 0 .6rem;letter-spacing:-.015em}
+h1{font-size:clamp(2.4rem,6vw,4.2rem)}h2{font-size:clamp(1.9rem,4vw,2.8rem)}h3{font-size:1.25rem}
+.eyebrow{font:700 .8rem var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--br);margin:0 0 .8rem}
+.lead{font-size:1.2rem;color:var(--mut);max-width:36rem}
+.page[hidden]{display:none}
+.page.in{animation:rise .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ph{padding:3.5rem 0 2rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem}
+.ph p{color:var(--mut);font-size:1.15rem;max-width:42rem;margin:0}
+.hero{padding:4rem 0 3rem}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.btn{display:inline-block;min-height:3.1rem;padding:.75rem 1.5rem;border-radius:.3rem;background:var(--btn);color:var(--btnt);font:700 1rem var(--ui);text-decoration:none;border:2px solid var(--btn);cursor:pointer;margin:.3rem .5rem .3rem 0}
+.btn.o{background:transparent;color:var(--ink)}.btn:hover{opacity:.88}
+.hmsg{counter-reset:m;background:var(--card);border:1px solid var(--line);border-radius:.4rem;padding:1.5rem;box-shadow:0 18px 40px -22px rgba(15,28,46,.45)}
+.hmsg .from,.scam-msg .from{font:700 .8rem var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:.6rem}
+.hmsg p{margin:.2rem 0 1rem;font-size:1.1rem}
+.hmsg mark{background:var(--rb);color:var(--ink);border-bottom:2px solid var(--r);padding:0 .15rem;counter-increment:m}
+.hmsg mark::after{content:counter(m);display:inline-block;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--r);color:var(--bg);font:700 .75rem/1.3rem var(--ui);text-align:center;margin-left:.25rem;vertical-align:super}
+.hmsg ol{margin:0;padding:.9rem 0 0 1.3rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--mut)}
+.idx a{display:grid;grid-template-columns:3.5rem 1fr auto;gap:1rem;align-items:baseline;padding:1.3rem 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink);transition:padding .25s}
+.idx a:last-child{border-bottom:1px solid var(--line)}.idx a:hover{padding-left:.6rem}
+.idx b{font:400 1.8rem var(--disp);color:var(--br)}.idx h3{margin:0}.idx span{color:var(--mut);display:block;font-size:.95rem}.idx i{font-style:normal;font-size:1.4rem}
+section.s{padding:3rem 0}
+.dk{background:var(--dk);color:#fff}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:2rem}
+.three h3{font-size:2rem;color:#e9c77d}.three p{color:#c9d1dc;margin:0}
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.4rem;padding:1.5rem}
+.card.d{border-left:4px solid var(--r)}.card.s{border-left:4px solid var(--g)}
+.card p,.card ul,.card ol{margin:.5rem 0 0}
+.ex{background:var(--rb);border-left:3px solid var(--r);padding:.7rem .9rem;font:.85rem/1.5 "Courier New",monospace;margin:.7rem 0;color:var(--ink)}
+.flags{padding-left:1.2rem}.flags li::marker{content:"\2715  ";color:var(--r);font-weight:700}
+.never{background:var(--dk);color:#fff;border-radius:.4rem;padding:2.4rem;margin-bottom:1.5rem}
+.never small{display:block;font:700 .8rem var(--ui);letter-spacing:.14em;text-transform:uppercase;color:#e9c77d}
+.never b{display:block;font:600 clamp(4rem,14vw,8rem)/1 var(--disp);color:#e9c77d;letter-spacing:-.03em}
+.never p{font:400 1.5rem/1.3 var(--disp);margin:.4rem 0 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.steps li{counter-increment:s;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:.4rem;padding:1.1rem 1.2rem 1.1rem 4.2rem;position:relative}
+.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:1.1rem;top:.9rem;font:400 1.7rem var(--disp);color:var(--br)}
+.steps b{display:block}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+.ok,.bad{border-radius:.4rem;padding:1.1rem 1.2rem;font-size:.95rem;margin-bottom:1rem}
+.ok{background:var(--gb);border-left:4px solid var(--g)}.bad{background:var(--rb);border-left:4px solid var(--r)}
+.sos .wrap{display:grid;gap:2rem}
+.sos .sub{color:#c9d1dc;max-width:40rem;margin:0}
+.call{display:flex;flex-wrap:wrap;gap:1rem}
+.call a{text-decoration:none;border-radius:.4rem;padding:1.1rem 1.5rem;display:block}
+.call .big{background:#e9dcc0;color:#0f1c2e}.call .big strong{display:block;font:600 clamp(4.5rem,14vw,7rem)/1 var(--disp)}
+.call .web{border:1px solid rgba(255,255,255,.5);color:#fff}.call .web strong{display:block;font-size:1.3rem;color:#e9c77d}
+body.hc .call .big{background:#fff;color:#000}
+.next{display:block;margin:3rem 0 0;padding:1.6rem 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.next small{display:block;font:700 .8rem var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--br)}
+.next span{font:400 clamp(1.6rem,4vw,2.2rem) var(--disp)}.next:hover span{text-decoration:underline}
+.scam-msg{background:var(--card);border:1px solid var(--ink);border-radius:.4rem;padding:1.2rem;font-size:1.05rem}
+.w{background:none;border:0;border-bottom:2px dotted var(--mut);font:inherit;color:inherit;cursor:pointer;padding:0 .1rem;margin:0;text-align:left}
+.w:hover{background:var(--rb)}.w[aria-pressed=true]{background:var(--rb);border-bottom:2px solid var(--r)}
+.w.right{background:var(--gb);border-bottom:2px solid var(--g)}.w.miss{outline:2px dashed var(--r);outline-offset:2px}.w.wrong{text-decoration:line-through;background:var(--rb)}
+.fb{margin-top:1rem;padding:1rem;border-radius:.4rem;background:var(--bg);border:1px solid var(--line)}.fb ul{padding-left:1.2rem}
+.opt{display:block;width:100%;text-align:left;min-height:3.1rem;margin:.5rem 0;padding:.7rem 1rem;border:1px solid var(--line);border-radius:.3rem;background:var(--card);font:1rem var(--ui);color:var(--ink);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--ink)}.opt.c{border:2px solid var(--g);background:var(--gb)}.opt.x{border:2px solid var(--r);background:var(--rb)}
+.bar{height:.4rem;background:var(--line);margin-bottom:1rem}.bar i{display:block;height:100%;background:var(--br);width:0;transition:width .3s}
+footer{background:var(--dk);color:#c9d1dc;padding:2.5rem 0;font-size:.9rem;margin-top:3rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 3rem;justify-content:space-between}footer b{color:#fff;font:600 1.3rem var(--disp)}footer p{margin:.3rem 0 0;max-width:34rem}
+@media(max-width:46rem){.hero .wrap,.two{grid-template-columns:1fr}nav{width:100%;overflow-x:auto;flex-wrap:nowrap}nav a{white-space:nowrap}.idx a{grid-template-columns:2.6rem 1fr}.idx i{display:none}.never{padding:1.6rem}}
+@media(prefers-reduced-motion:reduce){.page.in{animation:none}.idx a,.bar i{transition:none}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+
+.skip{position:absolute;left:-999px;top:.5rem;background:#fff;color:#000;padding:.6rem 1rem;z-index:50;font-weight:700}.skip:focus{left:.5rem}
+.xl header{position:static}
+nav a{font-size:1rem}.util,.util button{font-size:.9rem}.eyebrow{font-size:.85rem}.ex{font-size:.95rem}
+.page p,.page li{max-width:40rem}.hero .lead,.hmsg p{max-width:none}
+.note{color:var(--g);font-weight:700;margin:.4rem 0 1rem}
+.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:0 2rem;border-top:2px solid var(--br);margin:0 0 1rem;padding-top:1rem}
+.gloss div{padding:.4rem 0 1rem}.gloss dt{font:600 1.25rem var(--disp)}.gloss dd{margin:.2rem 0 0;color:var(--mut)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;padding:2.8rem 0;border-top:1px solid var(--line)}
+.split.alt .hmsg{order:2}.split h3{font-size:1.7rem}
+.signs{list-style:none;padding:0;counter-reset:n;margin:1rem 0 0}.signs li{counter-increment:n;position:relative;padding-left:2.3rem;margin:.6rem 0}
+.signs li::before{content:counter(n);position:absolute;left:0;top:.1rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--r);color:var(--bg);font:700 .85rem/1.6rem var(--ui);text-align:center}
+.tip{border-left:4px solid var(--g);background:var(--gb);padding:.7rem 1rem;margin:1rem 0 0}
+.secret,.row{display:grid;grid-template-columns:15rem 1fr;gap:2rem;padding:1.8rem 0;border-top:1px solid var(--line)}
+.secret b{font:600 clamp(2.6rem,6vw,3.6rem)/1 var(--disp);color:var(--br)}.secret h3,.row h3{margin:0 0 .3rem}.secret small{display:block;color:var(--g);font-weight:700;margin-top:.4rem}
+.chat{display:grid;gap:.6rem}.b{max-width:88%;padding:.7rem 1rem;border-radius:1rem 1rem 1rem .2rem;background:var(--card);border:1px solid var(--line)}
+.b.me{justify-self:end;background:var(--gb);border-color:var(--g);border-radius:1rem 1rem .2rem 1rem}
+.chat .from{font:700 .8rem var(--ui);color:var(--mut);letter-spacing:.06em;text-transform:uppercase}
+.seq{gap:0}.seq li{background:none;border:0;border-radius:0;padding:.2rem 0 2rem 4.6rem}
+.seq li::before{left:0;top:0;width:3.1rem;height:3.1rem;border:2px solid var(--br);border-radius:50%;background:var(--bg);text-align:center;line-height:2.8rem;font-size:1.3rem;z-index:1}
+.seq li::after{content:"";position:absolute;left:1.55rem;top:3.2rem;bottom:.2rem;border-left:2px solid var(--line)}.seq li:last-child::after{display:none}
+.upi .amt{font:600 2rem var(--disp)}.upi .acts{display:flex;gap:.6rem;margin:.8rem 0}.upi .acts span{flex:1;text-align:center;padding:.6rem;border-radius:.3rem;font-weight:700}
+.upi .pay{background:var(--r);color:var(--bg)}.upi .dec{background:var(--g);color:var(--bg)}
+.lessons{display:grid;gap:2.5rem}.lessons .card{padding:2rem;border-top:4px solid var(--br)}
+.call .big span{font-weight:700;font-size:1.05rem}
+@media(max-width:46rem){.split,.row,.secret{grid-template-columns:1fr;gap:1rem}.split.alt .hmsg{order:0}.split{gap:1.5rem}}
+
+html[lang=hi]{--ui:"Noto Sans Devanagari","Atkinson Hyperlegible",sans-serif;--disp:"Noto Serif Devanagari",Georgia,serif}
+html[lang=ml]{--ui:"Noto Sans Malayalam","Atkinson Hyperlegible",sans-serif;--disp:"Noto Serif Malayalam",Georgia,serif}
+html[lang=ml] body{line-height:1.9}html[lang=hi] body{line-height:1.75}
+.util .wrap{flex-wrap:wrap}.util span[role=group]{display:flex;gap:.4rem;align-items:center}
+.ln{background:var(--gb);padding:.7rem 1.4rem;text-align:center;border-bottom:1px solid var(--g)}
+.cform label{display:block;font-weight:700;margin:1rem 0 .3rem}
+.cform input{width:100%;max-width:26rem;min-height:3.1rem;padding:.6rem .8rem;font:1rem var(--ui);border:2px solid var(--ink);border-radius:.3rem;background:var(--card);color:var(--ink)}
+.cert{max-width:44rem;margin:1.5rem auto;padding:2.4rem 2rem;background:var(--card);border:3px double var(--br);text-align:center}
+.cert .t{font:600 clamp(1.6rem,4vw,2.4rem)/1.15 var(--disp)}.cert small{letter-spacing:.14em;text-transform:uppercase;color:var(--br);font-weight:700}
+.cert .cn{font:600 clamp(2rem,6vw,3.4rem)/1.15 var(--disp);color:var(--br);margin:.6rem 0;border-bottom:1px solid var(--line);padding-bottom:.4rem;overflow-wrap:anywhere}
+.cert p{margin:.5rem auto;max-width:none}.disc{font-size:.9rem;color:var(--mut);border-top:1px solid var(--line);padding-top:.8rem;margin-top:1.2rem}
+@media print{@page{size:A4 landscape;margin:12mm}.util,header,footer,.skip,.ph,.lessons,.next,.cform,#certlock,#certsec>.eyebrow,.ln,.chapter-complete,#learning-progress{display:none!important}body{background:#fff!important;color:#111!important;font-size:14pt!important}.page{display:none!important}.page[data-page="practice"]{display:block!important}.page[data-page="practice"]>.wrap>*:not(#certsec){display:none!important}#certsec{display:block!important;margin:0!important}#certsec .cert{display:block!important;max-width:none;width:100%;min-height:170mm;margin:0 auto;padding:22mm 25mm;background:#fff!important;color:#111!important;border:5px double #8a6420!important;break-inside:avoid}.cert .t{font-size:30pt}.cert .cn{font-size:36pt;color:#8a6420!important}.cert p{max-width:none!important}.cert .disc{font-size:9pt!important;color:#333!important}}
+
+.progress-card{max-width:58rem}.progress-head{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:1.05rem}.progress-track{height:.8rem;background:var(--line);border-radius:99px;overflow:hidden;margin:1rem 0}.progress-track span{display:block;width:0;height:100%;background:var(--g);transition:width .25s}.progress-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.3rem 0}.progress-stats div{background:var(--bg);padding:1rem;border-radius:.35rem}.progress-stats b,.progress-stats span{display:block}.progress-stats b{font:600 1.5rem var(--disp)}.progress-stats span{font-size:.85rem;color:var(--mut)}.chapter-complete{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin:1.4rem 0}.complete-status{color:var(--g);font-weight:700}.scenario-progress{font-weight:700;color:var(--br);margin:1rem 0}.scenario-options{display:grid;gap:.5rem;margin:1rem 0}.scenario-options button{text-align:left;min-height:3rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:.3rem;background:var(--card);color:var(--ink);font:1rem var(--ui);cursor:pointer}.scenario-options button:focus-visible{outline:4px solid var(--br);outline-offset:3px}.scenario-options button:disabled{opacity:.82;cursor:default}.scenario-options button.correct{border:2px solid var(--g);background:var(--gb)}.scenario-options button.incorrect{border:2px solid var(--r);background:var(--rb)}.scenario-takeaway{border-top:1px solid var(--line);padding-top:.8rem;margin-top:.8rem}.print-actions{text-align:center}.cert{min-height:15rem}.btn:disabled{opacity:.55;cursor:not-allowed}.xl .card,.xl .opt,.xl .scenario-options button{font-size:1.08em}
+@media(max-width:46rem){.progress-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.progress-head{display:block}.progress-head span{display:block;margin-top:.3rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="util"><div class="wrap"><span role="group" aria-label="Language"><button data-l="en" lang="en" aria-pressed="true">English</button><button data-l="hi" lang="hi" aria-pressed="false">हिन्दी</button><button data-l="ml" lang="ml" aria-pressed="false">മലയാളം</button></span><span role="group" aria-label="Reading settings">Reading:<button id="dn" aria-label="Make text smaller">A-</button><button id="up" aria-label="Make text larger">A+</button><button id="hc" aria-pressed="false">High contrast</button></span></div></div>
+<header><div class="wrap">
+<a class="brand" href="#home">CyberSafe <em>Seniors</em></a>
+<nav aria-label="Main"><a href="#scams">Scams</a><a href="#protect">Protect</a><a href="#payments">Payments</a><a href="#messages">Messages</a><a href="#practice">Practice</a><a class="cta" href="#help">Get help</a></nav>
+</div></header>
+
+<main id="main" tabindex="-1" style="outline:0">
+<div class="ln" id="ln" role="status" hidden></div>
+
+<div class="page" data-page="home" data-t="Home">
+<div class="hero"><div class="wrap">
+<div><p class="eyebrow">A guide to online safety</p>
+<h1>Real banks never ask for your OTP.</h1>
+<p class="lead">Phones help us talk to family, bank from home and pay bills. A few calm habits keep you and your money safe.</p>
+<p class="note">No jargon. No judgement. Go at your own pace.</p>
+<p><a class="btn" href="#scams">Start the guide</a><a class="btn o" href="#practice">Try Spot the Scam</a></p></div>
+<div class="hmsg" role="img" aria-label="A fake bank text message with four warning signs numbered: generic greeting, threat, odd link, and a request for your OTP.">
+<div class="from">SMS from +44 7700 900123</div>
+<p>Dear <mark>Customer</mark>, your account is <mark>blocked in 2 hours</mark>. Update KYC at <mark>hdfc-secure-kyc.top</mark>. Share the <mark>OTP</mark> with our agent.</p>
+<ol><li>Does not know your name</li><li>Threat and deadline</li><li>Strange web address</li><li>Nobody real asks for your OTP</li></ol></div>
+</div></div>
+<section class="s"><div class="wrap"><p class="eyebrow">The guide</p><h2>Six short chapters</h2><div class="idx" style="margin-top:1.5rem">
+<a href="#scams"><b>01</b><div><h3>Recognise scams</h3><span>Phishing, fake sites, prizes and impostors</span></div><i>→</i></a>
+<a href="#protect"><b>02</b><div><h3>Protect your secrets</h3><span>OTPs, PINs and passwords</span></div><i>→</i></a>
+<a href="#payments"><b>03</b><div><h3>Pay safely</h3><span>UPI and banking, step by step</span></div><i>→</i></a>
+<a href="#messages"><b>04</b><div><h3>Messages and calls</h3><span>WhatsApp, fake relatives and fake care lines</span></div><i>→</i></a>
+<a href="#help"><b>05</b><div><h3>If it has happened</h3><span>What to do in the first hour</span></div><i>→</i></a>
+<a href="#practice"><b>06</b><div><h3>Practise</h3><span>A hands-on exercise and a short quiz</span></div><i>→</i></a></div></div></section>
+<section class="s" id="learning-progress"><div class="wrap">
+<p class="eyebrow">Your learning</p><h2>Your progress</h2>
+<div class="card progress-card">
+<div class="progress-head"><strong id="progress-percent">0% complete</strong><span id="progress-summary">0 of 6 chapters completed</span></div>
+<div class="progress-track" role="progressbar" aria-label="Overall learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track"><span id="progress-fill"></span></div>
+<div class="progress-stats"><div><b id="chapters-count">0 / 6</b><span>Chapters</span></div><div><b id="scenarios-count">0 / 9</b><span>Practice scenarios</span></div><div><b id="quiz-best">—</b><span>Best quiz score</span></div><div><b id="quiz-attempts">0</b><span>Quiz attempts</span></div></div>
+<p id="remaining-text" class="note">6 chapters and 9 practice scenarios remaining.</p>
+<button class="btn o" id="reset-progress" type="button">Reset learning progress</button>
+<p class="disc">Your progress is stored only in this browser on this device. No account is required.</p>
+</div></div></section>
+<section class="s dk"><div class="wrap three"><div><h3>Stop.</h3><p>Scammers need you to rush. Do nothing for a minute.</p></div><div><h3>Think.</h3><p>Would a real bank ask this by phone or message?</p></div><div><h3>Ask.</h3><p>Call someone you trust, on a number you already have.</p></div></div></section>
+</div>
+
+<div class="page" data-page="scams" data-t="Recognise scams" hidden>
+<div class="wrap"><div class="ph"><p class="eyebrow">Chapter 01</p><h2>Recognise scams</h2><p>Scammers want you to feel rushed or scared. Real organisations never panic you into acting.</p></div>
+<dl class="gloss"><div><dt>Phishing</dt><dd>A fake message that tries to steal your details.</dd></div><div><dt>KYC</dt><dd>A form banks use to confirm who you are.</dd></div><div><dt>UPI collect request</dt><dd>A request that asks <i>you</i> to pay. It never gives you money.</dd></div><div><dt>OTP</dt><dd>A one-time code sent to your phone to approve a payment.</dd></div></dl>
+<div class="split"><div class="hmsg" role="img" aria-label="Example scam message with warning signs numbered"><div class="from">Example</div><p>From: <mark>support@bank-secure-alerts.xyz</mark><br>Your account will be <mark>BLOCKED today</mark>. <mark>Click here</mark> to verify your KYC.</p></div><div><h3>Phishing emails</h3><p>A fake message that pretends to be your bank to steal your details is called <b>phishing</b>.</p><ol class="signs"><li>Strange sender address</li><li>Threat and deadline</li><li>Asks you to click a link</li></ol><p class="tip"><b>KYC</b> means “Know Your Customer”, the form banks use to confirm who you are. Do not use a link in an unexpected message to update KYC. Contact your bank through its official app, website typed by you, branch or the number on your card.</p></div></div>
+<div class="split alt"><div class="hmsg" role="img" aria-label="Example scam message with warning signs numbered"><div class="from">Example</div><p>www.sbi-<mark>onIine</mark>-help.com</p></div><div><h3>Fake websites and links</h3><p>A fake website copies the look of a real one, with an address that is almost right.</p><ol class="signs"><li>The spelling is slightly off: a capital “I”, not an “l”</li></ol><p class="tip">A familiar-looking name or unusual web address can be misleading. Open your bank’s official app or type a verified address yourself; do not follow an unsolicited link.</p></div></div>
+<div class="split"><div class="hmsg" role="img" aria-label="Example scam message with warning signs numbered"><div class="from">Example</div><p><mark>Congratulations! You won ₹25,00,000.</mark> <mark>Pay ₹5,000 processing fee</mark> to claim.</p></div><div><h3>Lottery and prize scams</h3><p>A prize you never entered for is bait. The “fee” is the trap.</p><ol class="signs"><li>You never entered a contest</li><li>You must pay to receive money</li></ol><p class="tip">Real prizes never cost money.</p></div></div>
+<div class="split alt"><div class="hmsg" role="img" aria-label="Example scam message with warning signs numbered"><div class="from">Example</div><p>I am calling from the <mark>police</mark>. A parcel in your name has illegal items. <mark>Stay on the line.</mark></p></div><div><h3>Impersonation</h3><p>Someone pretends to be police, a bank or a courier, and frightens you into acting fast.</p><ol class="signs"><li>Claims to be an official</li><li>Keeps you on the phone</li></ol><p class="tip">Do not transfer money or share credentials because a caller claims to be an official. End the call and independently contact the relevant organisation.</p></div></div>
+<div class="chapter-complete"><button class="btn complete-chapter" data-chapter="scams" type="button">Mark this chapter complete</button><span class="complete-status" id="complete-scams" aria-live="polite"></span></div>
+<a class="next" href="#protect"><small>Next chapter</small><span>Protect your secrets →</span></a></div></div>
+
+<div class="page" data-page="protect" data-t="Protect your secrets" hidden>
+<div class="wrap"><div class="ph"><p class="eyebrow">Chapter 02</p><h2>Protect your secrets</h2><p>Three small codes guard your money. Treat them like the key to your house.</p></div>
+<div class="never"><small>The one rule</small><b>NEVER</b><p>share your OTP, PIN or password with anyone.</p></div>
+<div class="secret"><div><b>OTP</b><small>Who may ask for it? Nobody.</small></div><div><h3>Why OTPs stay private</h3><p>An OTP is a one-time key that lets money leave your account. Bank staff, police and delivery people never need it. If someone asks, it is a scam, even if they sound kind.</p></div></div>
+<div class="secret"><div><b>PIN</b><small>Who may ask for it? Nobody.</small></div><div><h3>Keep your PIN secret</h3><p>Your ATM or UPI PIN is only for <b>sending</b> money, never for receiving it. Do not tell it to helpers, shopkeepers or callers, and never write it on your card.</p></div></div>
+<div class="secret"><div><b>Password</b><small>Easy to remember, hard to guess.</small></div><div><h3>Choose a strong password</h3><p>Join 3 or 4 random words, such as <b>Blue-Mango-Train-Rain</b>, then add a number or symbol. Use a different password for each important account. Never use birthdays or names.</p></div></div>
+<div class="secret"><div><b>Details</b><small>You can always hang up.</small></div><div><h3>Suspicious requests</h3><p>Be careful if anyone asks for your Aadhaar, PAN, card number, CVV or bank details. Hang up and call the number printed on your card or passbook.</p></div></div>
+<div class="chapter-complete"><button class="btn complete-chapter" data-chapter="protect" type="button">Mark this chapter complete</button><span class="complete-status" id="complete-protect" aria-live="polite"></span></div>
+<a class="next" href="#payments"><small>Next chapter</small><span>Pay safely →</span></a></div></div>
+
+<div class="page" data-page="payments" data-t="Pay safely" hidden>
+<div class="wrap"><div class="ph"><p class="eyebrow">Chapter 03</p><h2>Pay safely</h2><p>Money apps are safe when used with care. Follow these five steps every time.</p></div>
+<div class="two"><ol class="steps seq">
+<li><b>Use only your bank’s official app</b>Download it from Google Play or the App Store, or ask at your branch.</li>
+<li><b>Check who you are paying</b>Read the name on screen. Does it match the person or shop?</li>
+<li><b>Never enter a UPI PIN to receive money</b>If a collect request or QR code asks for your PIN, press Decline.</li>
+<li><b>Read the amount and the words</b>Fake requests say “refund” or “prize” but actually take money from you.</li>
+<li><b>Pause before approving</b>If unsure, ring a family member or your bank. No real payment is that urgent.</li></ol>
+<div><div class="hmsg upi" role="img" aria-label="A fake UPI request asking you to pay 4,999 rupees, with Decline as the safe choice"><div class="from">Fake request on your phone</div><div>Rahul Traders requests</div><div class="amt">₹4,999</div><div>Note: Refund of your order</div><div class="acts"><span class="pay">Pay</span><span class="dec">Decline</span></div><p>You expected money, but this asks you to pay. Press <b>Decline</b>.</p></div>
+<div class="ok"><b>Safe habits</b><br>Avoid banking or making payments on public, open or unsecured Wi-Fi. Consider setting a daily UPI limit. Turn on SMS alerts. Log out after banking on a computer.</div></div></div>
+<div class="chapter-complete"><button class="btn complete-chapter" data-chapter="payments" type="button">Mark this chapter complete</button><span class="complete-status" id="complete-payments" aria-live="polite"></span></div>
+<a class="next" href="#messages"><small>Next chapter</small><span>Messages and calls →</span></a></div></div>
+
+<div class="page" data-page="messages" data-t="Messages and calls" hidden>
+<div class="wrap"><div class="ph"><p class="eyebrow">Chapter 04</p><h2>Messages and calls</h2><p>Most scams now arrive through WhatsApp, SMS and phone calls from people you do not know.</p></div>
+<div class="split"><div class="chat" role="img" aria-label="A WhatsApp-style chat: an unknown number asks for 20,000 rupees urgently, and the right reply is to call the old number first"><div class="from">Unknown number · “new number”</div><div class="b">Hi Dad, new number. Phone broke.</div><div class="b">Please send ₹20,000 urgently.</div><div class="b me">Let me call your old number first.</div></div><div><h3>Pretend relatives</h3><p>A stranger pretends to be your child or relative on a new number. This is one of the most common scams.</p><p class="tip">Call the person on their <b>old, saved number</b> before sending anything. A real relative will understand.</p></div></div>
+<div class="row"><h3>Fake forwarded messages</h3><div><div class="ex">“Forward to 10 people or your WhatsApp will be shut down!”</div><p>Chain messages like this are untrue. Do not forward what you cannot confirm.</p></div></div>
+<div class="row"><h3>Suspicious links</h3><div><div class="ex">“Free 3-month recharge! Tap: bit.ly/xx12”</div><p>Do not tap links from unknown numbers. Short links hide where they lead.</p></div></div>
+<div class="row"><h3>Fake customer care</h3><div><p>Numbers from search results or social media may be fake. Use only the number on your bill, card or the official website.</p></div></div>
+<div class="row"><h3>Investment and prize messages</h3><div><div class="ex">“Double your money in 7 days! Join our VIP stock group.”</div><p>Guaranteed returns do not exist. Never invest because a stranger added you to a group.</p></div></div>
+<div class="chapter-complete"><button class="btn complete-chapter" data-chapter="messages" type="button">Mark this chapter complete</button><span class="complete-status" id="complete-messages" aria-live="polite"></span></div>
+<a class="next" href="#help"><small>Next chapter</small><span>If it has happened →</span></a></div></div>
+
+<div class="page" data-page="help" data-t="Get help" hidden>
+<section class="dk sos" style="padding:4rem 0"><div class="wrap">
+<div><p class="eyebrow" style="color:#e9c77d">Chapter 05</p><h2>Think you were scammed? Act now.</h2><p class="sub">This can happen to anyone, including very smart people. Acting fast can often stop the money.</p></div>
+<div class="call"><a class="big" href="tel:1930"><span>National Cyber Crime Helpline: tap to call</span><strong>1930</strong></a><a class="web" href="https://cybercrime.gov.in">Report online<strong>cybercrime.gov.in</strong></a></div>
+<ol class="steps">
+<li><b>Call your bank immediately</b>Use the number on your card or passbook. Ask them to block the card, UPI or account.</li>
+<li><b>Report the transaction</b>Give the bank the date, time, amount and the account that received the money.</li>
+<li><b>Save everything</b>Screenshot messages, numbers, receipts and links. Do not delete anything.</li>
+<li><b>Report officially</b>Dial 1930 or file a complaint at cybercrime.gov.in. You can also visit your local police station.</li>
+<li><b>Tell someone you trust</b>You are not at fault, and sharing helps you recover.</li></ol>
+</div></section>
+<div class="wrap"><div class="chapter-complete"><button class="btn complete-chapter" data-chapter="help" type="button">Mark this chapter complete</button><span class="complete-status" id="complete-help" aria-live="polite"></span></div>
+<a class="next" href="#practice"><small>Final chapter</small><span>Practise what you learned →</span></a></div></div>
+
+<div class="page" data-page="practice" data-t="Practise" hidden>
+<div class="wrap"><div class="ph"><p class="eyebrow">Chapter 06</p><h2>Practise what you learned</h2><p>This practice is for learning. Your completed activities are saved on this device so you can continue later.</p></div>
+<div class="lessons">
+<div class="card"><p class="eyebrow">Practice centre · 9 everyday situations</p><h3>Choose the safest response</h3><p>Read each fictional situation, choose what you would do, and learn why that response is safer.</p><div class="scenario-progress" id="scenario-progress" aria-live="polite"></div><div class="scam-msg" id="scenario-card"><div class="from" id="scenario-type"></div><h3 id="scenario-title"></h3><p id="scenario-message"></p></div><div id="scenario-options" class="scenario-options"></div><div class="fb" id="scenario-feedback" hidden aria-live="polite"></div><p><button class="btn o" id="scenario-next" type="button" disabled>Next situation</button></p></div>
+<div class="card"><p class="eyebrow">Exercise 2 of 2 · eight questions</p><h3>Safety quiz</h3><div class="bar"><i id="qb"></i></div><div id="quiz" aria-live="polite"></div></div>
+</div>
+<section id="certsec" aria-live="polite" style="margin-top:2.5rem"><p class="eyebrow">Your certificate</p>
+<p id="certlock">Score at least 6 out of 8 in the safety quiz to unlock your certificate.</p>
+<div class="cform" id="certform" hidden><p>Well done. Enter your name to create your certificate.</p><label for="nm">Your name</label><input id="nm" maxlength="40" autocomplete="name"><p><button class="btn" id="mk">Create my certificate</button></p><p class="disc">This is not an officially recognised certificate. It is a personal keepsake from this guide only, and is not issued by any government body, bank or training authority.</p></div>
+<div class="cert" id="cert" hidden><small>CyberSafe Seniors</small><div class="t">Certificate of Completion</div><p>This certifies that</p><div class="cn" id="cname"></div><p>has completed the CyberSafe Seniors online safety guide.</p><p>Quiz score: <b id="cs"></b> · Date: <b id="cd"></b></p><p class="disc">This is not an officially recognised certificate. It is a personal keepsake from this guide only, and is not issued by any government body, bank or training authority.</p></div><p class="print-actions" id="print-actions" hidden><button class="btn" id="print-cert" type="button">Print / Save as PDF</button></p></section>
+<div class="chapter-complete"><button class="btn complete-chapter" data-chapter="practice" type="button">Mark this chapter complete</button><span class="complete-status" id="complete-practice" aria-live="polite"></span></div>
+<a class="next" href="#home"><small>Finished</small><span>Back to the start →</span></a></div></div>
+
+</main>
+
+<footer><div class="wrap">
+<div><b>CyberSafe Seniors</b><p>Simple online safety for everyone, at any age. For education only. Keep asking questions, you are never a bother.</p></div>
+<div><b style="font-size:1rem">In India</b><p>Dial <a href="tel:1930" style="color:#e9c77d">1930</a> to report cyber fraud.</p></div>
+</div></footer>
+
+<script>
+(function(){
+'use strict';
+var root=document.documentElement,body=document.body,storeKey='cybersafe-seniors-v2';
+var state={chapters:[],scenarios:[],attempts:0,best:null,lastScore:null,settings:{size:20,contrast:false,language:'en'},certificate:null};
+function load(){try{var saved=JSON.parse(localStorage.getItem(storeKey)||'null');if(saved&&typeof saved==='object')state=Object.assign(state,saved);if(!Array.isArray(state.chapters))state.chapters=[];if(!Array.isArray(state.scenarios))state.scenarios=[];state.settings=Object.assign({size:20,contrast:false,language:'en'},state.settings||{});}catch(e){}}
+function save(){try{localStorage.setItem(storeKey,JSON.stringify(state));}catch(e){announce('Progress could not be saved in this browser.');}}
+function announce(s){var n=document.getElementById('ln');if(n){n.hidden=false;n.textContent=s;}}
+load();
+// Reading and contrast preferences persist between page changes and visits.
+var sizes=[17,20,23,26,29],si=Math.max(0,sizes.indexOf(state.settings.size));if(si<0)si=1;
+function applySettings(){root.style.fontSize=sizes[si]+'px';root.classList.toggle('xl',si>=3);body.classList.toggle('hc',!!state.settings.contrast);document.getElementById('hc').setAttribute('aria-pressed',String(!!state.settings.contrast));}
+applySettings();
+document.getElementById('up').addEventListener('click',function(){si=Math.min(4,si+1);state.settings.size=sizes[si];applySettings();save();});
+document.getElementById('dn').addEventListener('click',function(){si=Math.max(0,si-1);state.settings.size=sizes[si];applySettings();save();});
+document.getElementById('hc').addEventListener('click',function(){state.settings.contrast=!state.settings.contrast;applySettings();save();});
+// Multi-page hash navigation: direct links, back/forward and active states.
+var pages=[].slice.call(document.querySelectorAll('[data-page]')),nav=[].slice.call(document.querySelectorAll('nav a')),main=document.getElementById('main'),first=true;
+function currentPage(){var key=location.hash.slice(1);return pages.some(function(p){return p.dataset.page===key;})?key:'home';}
+function swap(){var key=currentPage(),title='';pages.forEach(function(p){var active=p.dataset.page===key;p.hidden=!active;p.classList.remove('in');if(active){title=p.dataset.t||'';void p.offsetWidth;p.classList.add('in');}});nav.forEach(function(a){if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.title=(key==='home'?'':title+' – ')+'CyberSafe Seniors';if(!first)main.focus({preventScroll:true});first=false;window.scrollTo(0,0);renderProgress();}
+function navigate(){var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(document.startViewTransition&&!reduce&&!first){document.startViewTransition(swap);}else swap();}
+window.addEventListener('hashchange',navigate);window.addEventListener('popstate',navigate);navigate();
+// Chapter completion is explicit and reversible through the reset control.
+document.querySelectorAll('.complete-chapter').forEach(function(btn){btn.addEventListener('click',function(){var id=btn.dataset.chapter;if(!state.chapters.includes(id))state.chapters.push(id);save();var label=document.getElementById('complete-'+id);if(label)label.textContent='Chapter marked complete.';btn.textContent='Completed';btn.disabled=true;renderProgress();});});
+function renderProgress(){var completed=state.chapters.length,sc=state.scenarios.length,quizDone=state.attempts>0?1:0,total=6+9+1,pct=Math.round((completed+sc+quizDone)/total*100);var el=function(id){return document.getElementById(id);};if(!el('progress-percent'))return;el('progress-percent').textContent=pct+'% complete';el('progress-summary').textContent=completed+' of 6 chapters completed';el('progress-track').setAttribute('aria-valuenow',String(pct));el('progress-fill').style.width=pct+'%';el('chapters-count').textContent=completed+' / 6';el('scenarios-count').textContent=sc+' / 9';el('quiz-best').textContent=state.best===null?'—':state.best+' / 8';el('quiz-attempts').textContent=String(state.attempts);el('remaining-text').textContent=(6-completed)+' chapters, '+(9-sc)+' practice scenarios and '+(quizDone?0:1)+' quiz remaining.';document.querySelectorAll('.complete-chapter').forEach(function(b){var done=state.chapters.includes(b.dataset.chapter);b.disabled=done;b.textContent=done?'Completed':'Mark this chapter complete';var s=document.getElementById('complete-'+b.dataset.chapter);if(s)s.textContent=done?'Chapter marked complete.':'';});}
+// Nine fictional practice situations, each with feedback and a takeaway.
+var scenarios=[
+{type:'Bank message',title:'A message about KYC',message:'A text says your bank account will be restricted today unless you update KYC through a link. It asks for your card details and OTP.',options:['Open the link and fill in the details','Ignore the link and contact the bank through its official app, branch or verified number','Reply asking the sender to prove they work for the bank'],answer:1,why:'Unexpected messages with urgent KYC links can be phishing attempts. RBI warns customers not to share OTPs, PINs or confidential banking details.',take:'Reach your bank independently. Never use the contact details in a suspicious message.'},
+{type:'WhatsApp impersonation',title:'A relative has a new number',message:'An unknown WhatsApp number says: “Hi, it is your grandson. My phone is broken. Please send ₹18,000 quickly. I cannot take a call.”',options:['Send the money because the message sounds familiar','Ask for the UPI PIN to confirm identity','Call your relative using the old saved number or another trusted family contact'],answer:2,why:'A familiar name or family detail does not prove who is messaging. Verify through a contact method you already trust.',take:'Pause and independently verify before sending money.'},
+{type:'Parcel delivery',title:'A small redelivery fee',message:'A text says your parcel is waiting and asks you to pay ₹49 through a shortened link before midnight.',options:['Tap the link and pay the small amount','Check the order in the courier’s official app or website, without using the message link','Forward the link to a family group'],answer:1,why:'A small fee and a deadline can be used to collect payment details or direct you to a fake site.',take:'Check delivery status using an official channel you open yourself.'},
+{type:'Customer care',title:'A phone number in a search result',message:'You search online for a bank helpline. A number in a comment says it can quickly reverse failed transactions.',options:['Call it and share the details requested','Use the number printed on your card, passbook or the bank’s official website','Send your card photo to the number on WhatsApp'],answer:1,why:'Fake customer-care numbers can appear in search results, comments and social media posts. RBI advises using verified bank contact channels.',take:'Never share OTP, PIN, CVV or passwords with a caller.'},
+{type:'Electricity bill',title:'A disconnection warning',message:'A message claims your electricity will be disconnected in 30 minutes unless you call a mobile number and install an app to pay.',options:['Call the number and install the app','Check the bill through the electricity provider’s official app, website or printed bill','Share the message and ask strangers to confirm it'],answer:1,why:'Urgent threats and requests to install unfamiliar apps are warning signs. Remote-access apps can expose information on a device.',take:'Use the contact details printed on a genuine bill or the provider’s official website.'},
+{type:'Prize or investment',title:'Guaranteed returns',message:'A group promises to double your savings in seven days and says you must pay a joining fee today to reserve a place.',options:['Pay the fee before the offer expires','Ask the group admin for a personal guarantee','Do not pay; independently verify any financial offer and speak to a trusted, qualified adviser'],answer:2,why:'Guaranteed high returns and pressure to pay immediately are common investment-scam warning signs.',take:'Do not make financial decisions because a stranger creates urgency.'},
+{type:'OTP and UPI PIN',title:'A request to receive money',message:'Someone says they are sending you a refund and asks you to scan a QR code and enter your UPI PIN to receive it.',options:['Scan and enter the PIN to accept the refund','Do not enter the PIN; check the payment request carefully and decline anything unexpected','Tell the caller your OTP instead'],answer:1,why:'NPCI explains that scanning a QR code and entering a UPI PIN is for making a payment, not receiving money. A UPI PIN authorises a bank transaction.',take:'Never share your PIN or enter it just to receive money.'},
+{type:'Remote access',title:'A helper asks to see your screen',message:'A caller claiming to be technical support asks you to install a screen-sharing app and read out the code so they can fix a banking issue.',options:['Install it and follow their instructions','Share the code but keep your phone nearby','Stop the conversation and contact the organisation using its official channel'],answer:2,why:'Remote-access tools can let another person view or control activity on your device. RBI has warned about fraud involving remote-access applications.',take:'Do not install remote-access tools at an unknown caller’s request.'},
+{type:'Fake emergency call',title:'An urgent call from a “relative”',message:'A caller says a family member is in trouble and asks you to transfer money immediately. They tell you not to call anyone else.',options:['Transfer the money immediately','End the call and verify the situation by contacting the relative or another trusted person using a known number','Give the caller your bank details so they can explain'],answer:1,why:'An emergency story and a demand for secrecy are pressure tactics. A separate call to a known number helps verify the claim.',take:'Pause, verify independently and involve someone you trust.'}
+];
+var scenarioIndex=0,scenarioAnswered=false;var byId=function(id){return document.getElementById(id);};
+function renderScenario(){var s=scenarios[scenarioIndex];scenarioAnswered=false;byId('scenario-progress').textContent='Situation '+(scenarioIndex+1)+' of '+scenarios.length;byId('scenario-type').textContent=s.type;byId('scenario-title').textContent=s.title;byId('scenario-message').textContent=s.message;byId('scenario-options').innerHTML='';byId('scenario-feedback').hidden=true;byId('scenario-next').disabled=true;byId('scenario-next').textContent=scenarioIndex===8?'Finish practice':'Next situation';s.options.forEach(function(opt,i){var b=document.createElement('button');b.type='button';b.textContent=opt;b.addEventListener('click',function(){if(scenarioAnswered)return;scenarioAnswered=true;var correct=i===s.answer;byId('scenario-options').querySelectorAll('button').forEach(function(x,j){x.disabled=true;if(j===s.answer)x.classList.add('correct');else if(j===i)x.classList.add('incorrect');});var feedback=byId('scenario-feedback');feedback.innerHTML='';var strong=document.createElement('strong');strong.textContent=correct?'That is the safer choice.':'Not quite — here is the safer approach.';var p=document.createElement('p');p.textContent=s.why;var take=document.createElement('p');take.className='scenario-takeaway';take.textContent='Takeaway: '+s.take;feedback.appendChild(strong);feedback.appendChild(p);feedback.appendChild(take);feedback.hidden=false;if(!state.scenarios.includes(scenarioIndex)){state.scenarios.push(scenarioIndex);save();renderProgress();}byId('scenario-next').disabled=false;});byId('scenario-options').appendChild(b);});}
+byId('scenario-next').addEventListener('click',function(){if(scenarioIndex<8){scenarioIndex++;renderScenario();}else{scenarioIndex=0;renderScenario();announce('You have completed all nine practice situations. You can practise them again anytime.');}});renderScenario();
+// Quiz: consistent bands, attempt history summary, best score and review of incorrect answers.
+var Q=[
+{q:'A caller says they are from your bank and asks for the OTP to “stop fraud”. What do you do?',o:['Give it quickly, since they sound official','Hang up and call the number on your bank card','Give half of the OTP'],a:1,e:'Banks and genuine financial institutions do not ask you to share an OTP, PIN, password or CVV. Contact the bank yourself using a verified number.'},
+{q:'A UPI request says “Enter PIN to receive ₹5,000”. What is true?',o:['You must enter your PIN to receive money','Do not enter the PIN just to receive money; decline unexpected requests','It is safe if the amount is small'],a:1,e:'A UPI PIN authorises a bank transaction. NPCI says scanning a QR code and entering a PIN is for making payments, not receiving money.'},
+{q:'A message says “Hi Mum, new number. Send ₹15,000 now.” What is the best first step?',o:['Send the money and ask later','Reply with your bank details','Call your child on their old saved number'],a:2,e:'Verify through a number you already trust before sending money.'},
+{q:'Which is the strongest password choice?',o:['A name and birth year','A long, unique passphrase that is not reused','password123'],a:1,e:'Use a unique, hard-to-guess password for each important account. A password manager can help you keep track.'},
+{q:'You think you have lost money to a scam. What should you do?',o:['Wait a week to see if it comes back','Delete the messages','Contact your bank immediately and report the financial cyber fraud at 1930 or cybercrime.gov.in'],a:2,e:'Contact your bank immediately and report promptly through the national cybercrime helpline 1930 or the official portal. Keep transaction details and evidence.'},
+{q:'A message says your parcel is held and asks for a ₹49 fee through a link. What should you do?',o:['Pay quickly so it is not returned','Do not use the message link; check with the courier using its official app or website','Forward it to friends'],a:1,e:'Small fees and urgent links can be used to collect details. Open the courier’s official service independently.'},
+{q:'You search for your bank’s customer care and find a number on social media. What is safest?',o:['Call it, since it appeared in search','Use the number printed on your card, passbook or the bank’s official website','Message it on WhatsApp'],a:1,e:'Fake customer-care numbers are common. Use verified contact details from your bank.'},
+{q:'A message says “Forward to 10 people or your WhatsApp will be shut down.” What is true?',o:['It is an unverified chain message; do not forward it','Forward it to be safe','Reply with your phone number'],a:0,e:'Do not forward chain messages or warnings you cannot verify through an official source.'}
+];
+var qi=0,score=0,answers=[],quizBox=byId('quiz'),bar=byId('qb');
+function quizRender(){bar.style.width=(qi/Q.length*100)+'%';if(qi>=Q.length){bar.style.width='100%';state.attempts++;state.lastScore=score;state.best=state.best===null?score:Math.max(state.best,score);save();renderProgress();var band=score<=3?'Keep practising. Revisit the guide and try again.':score<=5?'Good progress. A little more practice will strengthen these habits.':score<=7?'Very good. You recognised most of the warning signs.':'Excellent. You answered every question correctly.';quizBox.innerHTML='';var h=document.createElement('h3');h.textContent='You scored '+score+' out of 8';var p=document.createElement('p');p.textContent=band;quizBox.appendChild(h);quizBox.appendChild(p);var review=document.createElement('div');review.className='fb';var rh=document.createElement('strong');rh.textContent='Review your answers';review.appendChild(rh);var ul=document.createElement('ol');answers.forEach(function(a,index){if(!a.correct){var li=document.createElement('li');li.textContent=Q[index].q+' Correct answer: '+Q[index].o[Q[index].a]+'. '+Q[index].e;ul.appendChild(li);}});if(!ul.children.length){var li=document.createElement('li');li.textContent='You got every answer right. Great work.';ul.appendChild(li);}review.appendChild(ul);quizBox.appendChild(review);var again=document.createElement('button');again.className='btn';again.type='button';again.textContent='Retake the quiz';again.addEventListener('click',function(){qi=0;score=0;answers=[];quizRender();});quizBox.appendChild(again);unlockCertificate(state.best);return;}
+var q=Q[qi];quizBox.innerHTML='';var eyebrow=document.createElement('p');eyebrow.className='eyebrow';eyebrow.textContent='Question '+(qi+1)+' of 8';var title=document.createElement('h3');title.textContent=q.q;quizBox.appendChild(eyebrow);quizBox.appendChild(title);q.o.forEach(function(option,index){var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=option;b.addEventListener('click',function(){var correct=index===q.a;answers[qi]={correct:correct,choice:index};if(correct)score++;quizBox.querySelectorAll('.opt').forEach(function(btn,j){btn.disabled=true;if(j===q.a)btn.classList.add('c');else if(j===index)btn.classList.add('x');});var f=document.createElement('div');f.className='fb';var strong=document.createElement('strong');strong.textContent=correct?'Correct.':'Not quite.';var expl=document.createElement('p');expl.textContent=q.e;var next=document.createElement('button');next.className='btn';next.type='button';next.textContent=qi===7?'See my score':'Next question';next.addEventListener('click',function(){qi++;quizRender();});f.appendChild(strong);f.appendChild(expl);f.appendChild(next);quizBox.appendChild(f);next.focus();});quizBox.appendChild(b);});}
+function unlockCertificate(v){if(v>=6){byId('certlock').hidden=true;byId('certform').hidden=false;byId('cs').textContent=v+' / 8';}else{byId('certlock').hidden=false;byId('certform').hidden=true;byId('certlock').textContent='You need 6 out of 8 to unlock the certificate. Your score was '+v+' / 8. Retake the quiz when you are ready.';}}
+byId('mk').addEventListener('click',function(){var input=byId('nm'),name=input.value.trim();if(!name){input.focus();return;}if(state.best===null||state.best<6){announce('Complete the quiz with at least 6 out of 8 to create your certificate.');return;}var date=new Date();byId('cname').textContent=name;byId('cs').textContent=state.best+' / 8';byId('cd').textContent=date.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});state.certificate={name:name,score:state.best,date:date.toISOString()};save();byId('cert').hidden=false;byId('print-actions').hidden=false;byId('cert').scrollIntoView({block:'center',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+byId('print-cert').addEventListener('click',function(){window.print();});
+// Reset requires confirmation and clears only this site's learning data.
+byId('reset-progress').addEventListener('click',function(){if(!window.confirm('Reset all CyberSafe Seniors learning progress, quiz scores and certificate details on this device? This cannot be undone.'))return;state.chapters=[];state.scenarios=[];state.attempts=0;state.best=null;state.lastScore=null;state.certificate=null;save();document.querySelectorAll('.complete-chapter').forEach(function(b){b.disabled=false;b.textContent='Mark this chapter complete';});byId('cert').hidden=true;byId('print-actions').hidden=true;byId('certform').hidden=true;byId('certlock').hidden=false;byId('certlock').textContent='Score at least 6 out of 8 in the safety quiz to unlock your certificate.';qi=0;score=0;answers=[];quizRender();renderProgress();announce('Your learning progress has been reset.');});
+// Translation dictionaries: no remote runtime or fragile text-replacement dependency. Untranslated longer passages remain in English and are disclosed to the learner.
+var translations={
+hi:{'Scams':'धोखाधड़ी','Protect':'सुरक्षा','Payments':'भुगतान','Messages':'संदेश','Practice':'अभ्यास','Get help':'मदद पाएँ','Reading:':'पढ़ने के लिए:','High contrast':'उच्च कंट्रास्ट','A guide to online safety':'ऑनलाइन सुरक्षा के लिए एक मार्गदर्शिका','Real banks never ask for your OTP.':'असली बैंक आपसे कभी OTP नहीं माँगते।','Phones help us talk to family, bank from home and pay bills. A few calm habits keep you and your money safe.':'फ़ोन से हम परिवार से बात करते हैं, घर बैठे बैंकिंग करते हैं और बिल भरते हैं। कुछ सावधान आदतें आपको और आपके पैसे को सुरक्षित रखती हैं।','No jargon. No judgement. Go at your own pace.':'कठिन शब्द नहीं। कोई आलोचना नहीं। अपनी गति से सीखें।','Start the guide':'गाइड शुरू करें','Try Spot the Scam':'धोखाधड़ी पहचानें','Six short chapters':'छह छोटे अध्याय','Recognise scams':'धोखाधड़ी पहचानें','Protect your secrets':'अपनी गोपनीय जानकारी सुरक्षित रखें','Pay safely':'सुरक्षित भुगतान करें','Messages and calls':'संदेश और फ़ोन कॉल','If it has happened':'यदि धोखाधड़ी हो गई है','Practise':'अभ्यास करें','Stop.':'रुकें।','Think.':'सोचें।','Ask.':'पूछें।','The guide':'गाइड','Your progress':'आपकी प्रगति','Your learning':'आपकी सीख','Mark this chapter complete':'इस अध्याय को पूरा चिह्नित करें','Reset learning progress':'सीखने की प्रगति रीसेट करें','Spot the scam':'धोखाधड़ी पहचानें','Safety quiz':'सुरक्षा प्रश्नोत्तरी','Your certificate':'आपका प्रमाणपत्र','Score at least 6 out of 8 in the safety quiz to unlock your certificate.':'प्रमाणपत्र पाने के लिए सुरक्षा प्रश्नोत्तरी में 8 में से कम से कम 6 अंक प्राप्त करें।','Your name':'आपका नाम','Create my certificate':'मेरा प्रमाणपत्र बनाएँ','Certificate of Completion':'समापन प्रमाणपत्र','This certifies that':'यह प्रमाणित करता है कि','Print / Save as PDF':'प्रिंट करें / PDF के रूप में सहेजें','A caller says they are from your bank and asks for the OTP to “stop fraud”. What do you do?':'एक कॉल करने वाला कहता है कि वह आपके बैंक से है और धोखाधड़ी रोकने के लिए OTP माँगता है। आप क्या करेंगे?','Hang up and call the number on your bank card':'कॉल काटें और अपने बैंक कार्ड पर दिए नंबर पर कॉल करें','Do not enter the PIN just to receive money; decline unexpected requests':'पैसे प्राप्त करने के लिए PIN न डालें; अनजान अनुरोध अस्वीकार करें','Call your child on their old saved number':'अपने बच्चे के पुराने सेव किए गए नंबर पर कॉल करें','You think you have lost money to a scam. What should you do?':'आपको लगता है कि धोखाधड़ी में आपके पैसे चले गए हैं। आपको क्या करना चाहिए?','Retake the quiz':'प्रश्नोत्तरी फिर से दें','Next question':'अगला प्रश्न','See my score':'मेरा स्कोर देखें','Correct.':'सही।','Not quite.':'पूरी तरह सही नहीं।','Keep practising. Revisit the guide and try again.':'अभ्यास जारी रखें। गाइड फिर पढ़ें और दोबारा कोशिश करें।','Good progress. A little more practice will strengthen these habits.':'अच्छी प्रगति। थोड़ा और अभ्यास इन आदतों को मज़बूत करेगा।','Very good. You recognised most of the warning signs.':'बहुत अच्छा। आपने अधिकांश चेतावनी संकेत पहचान लिए।','Excellent. You answered every question correctly.':'शानदार। आपने सभी प्रश्नों के सही उत्तर दिए।'},
+ml:{'Scams':'തട്ടിപ്പുകൾ','Protect':'സംരക്ഷണം','Payments':'പണമിടപാട്','Messages':'സന്ദേശങ്ങളും കോളുകളും','Practice':'പരിശീലനം','Get help':'സഹായം തേടൂ','Reading:':'വായന:','High contrast':'ഉയർന്ന കോൺട്രാസ്റ്റ്','A guide to online safety':'ഓൺലൈൻ സുരക്ഷയ്ക്കുള്ള വഴികാട്ടി','Real banks never ask for your OTP.':'യഥാർത്ഥ ബാങ്കുകൾ നിങ്ങളോട് ഒരിക്കലും OTP ചോദിക്കില്ല.','Phones help us talk to family, bank from home and pay bills. A few calm habits keep you and your money safe.':'ഫോൺ വഴി കുടുംബത്തോട് സംസാരിക്കാനും വീട്ടിലിരുന്ന് ബാങ്കിങ് നടത്താനും ബില്ലുകൾ അടയ്ക്കാനും കഴിയും. കുറച്ച് സുരക്ഷാശീലങ്ങൾ നിങ്ങളെയും പണത്തെയും സംരക്ഷിക്കും.','No jargon. No judgement. Go at your own pace.':'സങ്കീർണ്ണമായ വാക്കുകളില്ല. കുറ്റപ്പെടുത്തലില്ല. നിങ്ങളുടെ വേഗത്തിൽ പഠിക്കൂ.','Start the guide':'ഗൈഡ് തുടങ്ങാം','Try Spot the Scam':'തട്ടിപ്പ് തിരിച്ചറിയാം','Six short chapters':'ആറ് ചെറിയ അധ്യായങ്ങൾ','Recognise scams':'തട്ടിപ്പുകൾ തിരിച്ചറിയുക','Protect your secrets':'രഹസ്യവിവരങ്ങൾ സംരക്ഷിക്കുക','Pay safely':'സുരക്ഷിതമായി പണമടയ്ക്കുക','Messages and calls':'സന്ദേശങ്ങളും ഫോൺ കോളുകളും','If it has happened':'തട്ടിപ്പ് സംഭവിച്ചാൽ','Practise':'പരിശീലിക്കുക','Stop.':'നിർത്തൂ.','Think.':'ചിന്തിക്കൂ.','Ask.':'ചോദിക്കൂ.','The guide':'വഴികാട്ടി','Your progress':'നിങ്ങളുടെ പുരോഗതി','Your learning':'നിങ്ങളുടെ പഠനം','Mark this chapter complete':'ഈ അധ്യായം പൂർത്തിയാക്കിയതായി അടയാളപ്പെടുത്തുക','Reset learning progress':'പഠന പുരോഗതി പുനഃസജ്ജമാക്കുക','Spot the scam':'തട്ടിപ്പ് തിരിച്ചറിയുക','Safety quiz':'സുരക്ഷാ ക്വിസ്','Your certificate':'നിങ്ങളുടെ സർട്ടിഫിക്കറ്റ്','Score at least 6 out of 8 in the safety quiz to unlock your certificate.':'സർട്ടിഫിക്കറ്റ് ലഭിക്കാൻ സുരക്ഷാ ക്വിസിൽ 8-ൽ കുറഞ്ഞത് 6 മാർക്ക് നേടണം.','Your name':'നിങ്ങളുടെ പേര്','Create my certificate':'എന്റെ സർട്ടിഫിക്കറ്റ് സൃഷ്ടിക്കുക','Certificate of Completion':'പൂർത്തീകരണ സർട്ടിഫിക്കറ്റ്','This certifies that':'ഇത് സാക്ഷ്യപ്പെടുത്തുന്നത്','Print / Save as PDF':'പ്രിന്റ് ചെയ്യുക / PDF ആയി സേവ് ചെയ്യുക','A caller says they are from your bank and asks for the OTP to “stop fraud”. What do you do?':'ബാങ്കിൽ നിന്നാണെന്ന് പറഞ്ഞ് ഒരാൾ തട്ടിപ്പ് തടയാൻ OTP ചോദിക്കുന്നു. നിങ്ങൾ എന്ത് ചെയ്യും?','Hang up and call the number on your bank card':'കോൾ അവസാനിപ്പിച്ച് ബാങ്ക് കാർഡിലുള്ള നമ്പറിൽ വിളിക്കുക','Do not enter the PIN just to receive money; decline unexpected requests':'പണം സ്വീകരിക്കാൻ PIN നൽകരുത്; പ്രതീക്ഷിക്കാത്ത അഭ്യർത്ഥനകൾ നിരസിക്കുക','Call your child on their old saved number':'കുട്ടിയുടെ പഴയതായി സേവ് ചെയ്ത നമ്പറിൽ വിളിക്കുക','You think you have lost money to a scam. What should you do?':'തട്ടിപ്പിലൂടെ പണം നഷ്ടപ്പെട്ടതായി സംശയമുണ്ടോ? എന്ത് ചെയ്യണം?','Retake the quiz':'ക്വിസ് വീണ്ടും ചെയ്യുക','Next question':'അടുത്ത ചോദ്യം','See my score':'എന്റെ സ്കോർ കാണുക','Correct.':'ശരി.','Not quite.':'അത് ശരിയായില്ല.','Keep practising. Revisit the guide and try again.':'പരിശീലനം തുടരൂ. ഗൈഡ് വീണ്ടും വായിച്ച് ശ്രമിക്കൂ.','Good progress. A little more practice will strengthen these habits.':'നല്ല പുരോഗതി. കുറച്ച് കൂടി പരിശീലിച്ചാൽ ഈ ശീലങ്ങൾ ശക്തമാകും.','Very good. You recognised most of the warning signs.':'വളരെ നല്ലത്. മിക്ക മുന്നറിയിപ്പ് സൂചനകളും തിരിച്ചറിഞ്ഞു.','Excellent. You answered every question correctly.':'മികച്ചത്. എല്ലാ ചോദ്യങ്ങൾക്കും ശരിയായി ഉത്തരം നൽകി.'}
+};
+var originalText=new WeakMap(),activeLanguage='en';
+function translateStatic(lang){activeLanguage=lang;root.lang=lang;document.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.l===lang));});var dict=translations[lang]||{};var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);nodes.forEach(function(node){var parent=node.parentElement;if(!parent||parent.closest('script,style,[data-l],.brand,#ln,.cert .cn'))return;var original=originalText.get(node);if(original===undefined){original=node.nodeValue;originalText.set(node,original);}var trimmed=original.trim();if(!trimmed)return;var translated=dict[trimmed];node.nodeValue=translated?original.replace(trimmed,translated):original;});}
+document.querySelectorAll('[data-l]').forEach(function(b){b.addEventListener('click',function(){translateStatic(b.dataset.l);state.settings.language=b.dataset.l;save();if(b.dataset.l!=='en')announce('Some long chapter paragraphs and practice explanations remain in English in this build.');else byId('ln').hidden=true;});});
+if(state.settings.language!=='en')translateStatic(state.settings.language);
+quizRender();if(state.best!==null&&state.best>=6){unlockCertificate(state.best);}if(state.certificate){byId('nm').value=state.certificate.name||'';byId('cname').textContent=state.certificate.name||'';byId('cs').textContent=(state.certificate.score||state.best)+' / 8';byId('cd').textContent=new Date(state.certificate.date).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});byId('cert').hidden=false;byId('print-actions').hidden=false;}renderProgress();
+})();
+</script>
+</body>
+</html>
